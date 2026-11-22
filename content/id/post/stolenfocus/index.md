@@ -5,8 +5,8 @@ summary: "Johann Hari bilang fokus kita dicuri. James Marriott bilang kita masuk
 authors: [admin]
 tags: [buku, media, demokrasi, media sosial, literasi]
 categories: [Lain-lain]
-date: 2026-11-22T18:00:00+07:00
-lastmod: 2026-11-22T18:00:00+07:00
+date: 2026-11-22T16:00:00+07:00
+lastmod: 2026-11-22T16:00:00+07:00
 featured: false
 draft: false
 ---
