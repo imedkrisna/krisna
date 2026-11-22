@@ -8,7 +8,7 @@ categories: [Lain-lain]
 date: 2026-11-22T18:00:00+07:00
 lastmod: 2026-11-22T18:00:00+07:00
 featured: false
-draft: true
+draft: false
 ---
 
 Saya sedang membaca [*Stolen Focus*](https://stolenfocusbook.com/) karya Johann Hari. Sudah hampir selesai, dan dari awal memang niat menulis soal buku ini kalau sudah tamat. Tapi kemarin saya ketemu video obrolan Mary Harrington dengan kolumnis James Marriott berjudul [*We're Entering the New Dark Ages*](https://www.youtube.com/watch?v=XYKYcm1UVL8), dan isinya nyambung sekali dengan bukunya. Ya sudah, tulis sekarang saja, sebelum fokus saya dicuri hal lain.
