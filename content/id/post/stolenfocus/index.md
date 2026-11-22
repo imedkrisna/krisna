@@ -1,5 +1,5 @@
 ---
-title: "Fokus yang dicuri dan zaman kegelapan baru"
+title: "Short video, fokus yang hilang, dan maknanya bagi demokrasi"
 subtitle: ""
 summary: "Johann Hari bilang fokus kita dicuri. James Marriott bilang kita masuk masyarakat pasca-literasi. Keduanya khawatir soal hal yang sama: demokrasi butuh orang yang sanggup berpikir lama."
 authors: [admin]
