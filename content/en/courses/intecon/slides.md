@@ -36,3 +36,4 @@ slides:
 
 - {{% staticref "/intecon/services/services.html" "newtab" %}}Advanced: Trade in Services{{% /staticref %}}
 - {{% staticref "/intecon/bartik/bartik.html" "newtab" %}}Advanced: Bartik Instrument{{% /staticref %}}
+- {{% staticref "/intecon/stp/index.html" "newtab" %}}Advanced: Strategic Export Policy under Imperfect Market{{% /staticref %}}
