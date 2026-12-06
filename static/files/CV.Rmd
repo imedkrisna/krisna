@@ -20,21 +20,28 @@ Aside
 Contact Info {#contact}
 --------------------------------------------------------------------------------
 
-- <i class="fa fa-envelope"></i> imed@krisna.or.id 
-- <i class="fa fa-globe"></i> [imedkrisna.github.io](https:imedkrisna.github.io/)
+- <i class="fa fa-envelope"></i> imed@krisna.or.id
+- <i class="fa fa-globe"></i> [imedkrisna.github.io](https://imedkrisna.github.io/)
 - <i class="fa fa-globe"></i> [krisna.or.id](https://krisna.or.id/)
-- For more information, please contact me via email.
+- <i class="fab fa-orcid"></i> [0000-0001-8695-0514](https://orcid.org/0000-0001-8695-0514)
+- <i class="fa fa-graduation-cap"></i> [Google Scholar](https://scholar.google.com/citations?user=FtBxfAcAAAAJ&hl=en)
+- <i class="fab fa-github"></i> [imedkrisna](https://github.com/imedkrisna)
+
+Full CV {#fullcv}
+--------------------------------------------------------------------------------
+
+This is a two-page CV. The full list of publications, working papers, teaching, consulting and talks is at [imedkrisna.github.io/cv.html](https://imedkrisna.github.io/cv.html).
 
 Skills {#skills}
 --------------------------------------------------------------------------------
 
-- Trained in economics with heavy use of various types of panel data regressions to evaluate policies
+- Econometrics and data: Stata, R, Python
 
-- Have a long exposure with Stata, R, and Python for data analytics and econometrics
+- CGE modelling: GEMPACK (GTAP family)
 
-- Experience in running structural model (e.g. GTAP) with GEMPACK software
+- Documents: Quarto, $\LaTeX$
 
-- Good familiarity with various data & docs processing tools (Microsoft Office, Google Docs, Quarto & $\LaTeX$)
+- Languages: Indonesian (native), English (fluent)
 
 Disclaimer {#disclaimer}
 --------------------------------------------------------------------------------
@@ -49,9 +56,53 @@ Main
 Krisna Gupta {#title}
 --------------------------------------------------------------------------------
 
-### Expert Staff at National Economic Council
+### Economist, National Economic Council of Indonesia (DEN)
 
-Expert Staff at National Economic Council / Tenaga Ahli Madya di Dewan Ekonomi Nasional (DEN). Other affiliations include [Politeknik APP Jakarta](https://www.poltekapp.ac.id),  [Universitas Indonesia](https://www.ui.ac.id/), and [CIPS Indonesia](https://www.cips-indonesia.org/about).
+Economist working on trade, industry and macroeconomic policy with CGE models and applied econometrics. Lecturer at [Universitas Indonesia](https://www.ui.ac.id/) and senior fellow at [CIPS Indonesia](https://www.cips-indonesia.org/about).
+
+Employment {data-icon=suitcase}
+--------------------------------------------------------------------------------
+
+### Advisor (Tenaga Ahli Madya)
+
+Dewan Ekonomi Nasional (National Economic Council)
+
+Jakarta, Indonesia
+
+Present - 2025
+
+- Research lead, DEN Economic Lab: CGE and macro modelling
+
+### Lecturer
+
+Faculty of Economics and Business, Universitas Indonesia
+
+Depok, Indonesia
+
+Present - 2022
+
+- International economics and finance; Southeast Asian economies
+
+### Senior Fellow
+
+Center for Indonesian Policy Studies (CIPS)
+
+Jakarta, Indonesia
+
+Present - 2022
+
+- Led RCEP project (2022); OECD accession study (2024-2025)
+
+### Earlier positions
+
+N/A
+
+N/A
+
+2025 - 2010
+
+- Lecturer, Politeknik APP (2016, 2022-2025); Tutor, ANU (2017-2022)
+- Staff, Pusdiklat Industri, Ministry of Industry (2010-2015)
 
 Education {data-icon=graduation-cap data-concise=true}
 --------------------------------------------------------------------------------
@@ -64,171 +115,92 @@ Canberra, Australia
 
 2022
 
-### Universitas Indonesia
+### Universitas Indonesia and VU University Amsterdam
 
-M.S.E. in Economics
+M.S.E. and M.Sc. in Economics (double degree)
 
-Depok, Indonesia
-
-2014
-
-### VU University Amsterdam
-
-M.Sc. in Economics
-
-Amsterdam, The Netherlands
+Depok and Amsterdam
 
 2014
 
+Grants and Prizes {data-icon=award data-concise=true}
+--------------------------------------------------------------------------------
+
+### Bank Indonesia Research Grant
+
+Global uncertainty and Indonesian provinces
+
+N/A
+
+2025
+
+### Templeton World Charity Foundation
+
+CIPS paper series on trade and human flourishing
+
+N/A
+
+2023-2024
+
+### Hadi Soesastro Prize
+
+Australian Government prize for Indonesia research
+
+N/A
+
+2019
 
 Selected Research and Publications {data-icon=laptop}
 --------------------------------------------------------------------------------
 
-### Book
+### Journal articles and book chapters
 
-- Gupta, Krisna and Enny Mardjono (2021). *Indonesia Emas Berkelanjutan 2045: Kumpulan Pemikiran Pelajar Indonesia Sedunia Seri 01 Ekonomi*. Jakarta: LIPI Press. [ISBN: 978-602-496-208-1](https://lipipress.lipi.go.id/detailpost/indonesia-emas-berkelanjutan-2045-kumpulan-pemikiran-pelajar-indonesia-sedunia-seri-01-ekonomi)
-
-N/A
-
-### Journal Article
-
-- Gupta, Krisna. (2023). [Indonesia doubles down on nickel export bans and downstreaming](https://press.anu.edu.au/publications/journals/east-asia-forum-quarterly/east-asia-forum-quarterly-volume-15-number-4-2023). *East Asia Forum Quarterly*, 15(4), 36-38. 
-- Gupta, Krisna. (2023). [The Heterogenous Impact of Tariff and NTM on Total Factor Productivity of Indonesian Firms](https://www.tandfonline.com/doi/full/10.1080/00074918.2021.2016613). *Bulletin of Indonesian Economic Studies*, 59(2),269-300.
+- Gupta, Krisna, Riandy Laksono and Rizki N. Siregar. (2026). [Prabowonomics: Can Indonesia Really Grow at 8%?](https://doi.org/10.1080/00074918.2026.2638632) *Bulletin of Indonesian Economic Studies*.
+- Gupta, Krisna and Radityo Dharmaputra. (2026). Indonesia in BRICS: Between Economic Diversification and Personalised Politics. In *ASEAN Goes BRICS*, Friedrich Naumann Stiftung.
+- Gupta, Krisna. (2023). [The Heterogenous Impact of Tariff and NTM on Total Factor Productivity of Indonesian Firms](https://www.tandfonline.com/doi/full/10.1080/00074918.2021.2016613). *Bulletin of Indonesian Economic Studies*, 59(2), 269-300.
 - Gupta, Krisna. (2021). [The Importance of Financial Liberalisation for Economic Growth: The Case of Indonesia](https://www.tandfonline.com/doi/full/10.1080/00074918.2020.1747596). *Bulletin of Indonesian Economic Studies*, 57(2), 175-201.
 
 N/A
 
-### Policy Paper
+### Working and policy papers
 
-- Gupta, Krisna, Deasy Pane and Donny Pasaribu. (2022). ["The advent of a new trade governance after the Omnibus Law: Neraca Komoditas"](https://www.cips-indonesia.org/neraca-komoditas-policy-paper). *CIPS Policy Paper* no.47.
-
-N/A
-
-### Popular Publications / Oped
-
-- Gupta, Krisna (2024). [Hilirisasi dan kompleksitas ekonomi](https://www.kompas.id/baca/opini/2024/01/21/hilirisasi-dan-peningkatan-kompleksitas-ekonomi) / [Downstreaming and economic complexity](https://www.kompas.id/baca/english/2024/01/21/en-hilirisasi-dan-peningkatan-kompleksitas-ekonomi). Kompas.
-- Gupta, Krisna and Dhany Ratana (2023). [Indonesia’s stubborn logistics dilemma](https://www.eastasiaforum.org/2023/08/18/indonesias-stubborn-logistics-dilemma/). East Asia Forum.
-- Gupta, Krisna. 2022. [Indonesia's claim that banning nickel exports spurs downstreaming is questionable](https://theconversation.com/indonesias-claim-that-banning-nickel-exports-spurs-downstreaming-is-questionable-180229). The Conversation.
-- Gupta, Krisna and Deasy Pane. 2021. ["Restrictive regulations on foreign trade may hurt economy"](https://www.thejakartapost.com/paper/2021/03/11/restrictive-regulations-on-foreign-trade-may-hurt-economy.html). *The Jakarta Post*.
-
-
-
+- Gupta, Krisna, Timothy Ginting and Meizahra Afidatie. (2026). [Forecasting Indonesian National and Provincial GDP Using Nighttime Light Index](https://dewanekonomi.go.id/publikasi/forecasting-indonesian-national-and-provincial-gdp-using-nighttime-light-index). *DEN Working Paper* No. 3.
+- Mansur, Alfan, Krisna Gupta and Timothy Ginting. (2026). [The Asymmetric Wealth Effect: Evidence from Stock Market Crashes and Retail Consumption in Indonesia](https://github.com/den-econ/wealth-effect). *DEN Working Paper* No. 5.
+- Gupta, Krisna, Deasy Pane and Donny Pasaribu. (2022). [The Advent of a New Trade Governance after the Omnibus Law: Neraca Komoditas](https://www.cips-indonesia.org/neraca-komoditas-policy-paper). *CIPS Policy Paper* No. 47.
 
 N/A
 
+### Op-eds
 
+- Gupta, Krisna. (2024). [Hilirisasi dan kompleksitas ekonomi](https://www.kompas.id/baca/opini/2024/01/21/hilirisasi-dan-peningkatan-kompleksitas-ekonomi). *Kompas*.
+- Gupta, Krisna and Dhany Ratana. (2023). [Indonesia's stubborn logistics dilemma](https://www.eastasiaforum.org/2023/08/18/indonesias-stubborn-logistics-dilemma/). *East Asia Forum*.
 
+N/A
 
-Teaching Experience {data-icon=chalkboard-teacher}
+Selected Consulting {data-icon=handshake data-concise=true}
 --------------------------------------------------------------------------------
 
-### Politeknik APP Jakarta
+### Cigarette excise elasticity, ADBI and Johns Hopkins
 
-- [Research method](https://www.krisna.or.id/courses/metopel/)
-- [Introduction to economics](https://www.krisna.or.id/courses/ekon/)
-
+Presented at [*Transforming Public Health Through Strategic Taxation*](https://www.adb.org/news/events/transforming-public-health-through-strategic-taxation) ([event page](https://events.development.asia/learning-events/transforming-public-health-through-strategic-taxation))
 
 N/A
 
+2024
 
+### Tax policy evaluation, Prospera
 
-### Universitas Indonesia
-
-- [International economics part 1](https://www.krisna.or.id/courses/intecon/)
-- [International finance part 1](https://www.krisna.or.id/courses/intfin/)
-
+Excise elasticity and the impact of import tax facilities
 
 N/A
 
+2023
 
+### RCEP strategic implementation, CIPS and Prospera
 
+Project lead; RCEP action plan for the government
 
-
-
-
-
-
-
-Consulting Experience {data-icon=suitcase}
---------------------------------------------------------------------------------
-
-### Expert / Tenaga Ahli
-
-National Economic Council / Dewan Ekonomi Nasional
-
-Jakarta, Indonesia
-
-2025
-
-::: concise
-- Economic modeling and policy evaluation
-- Work closely with the Indonesian government
-:::
-
-### Economist
-
-Center for Indonesian Policy Studies
-
-Jakarta, Indonesia
-
-2024-2025
-
-::: concise
-- Estimate a potential impact of Indonesian OECD accession.
-- CGE and Stata is used.
-- Lead by Hasran.
-:::
-
-### Policy Analyst
-
-Asian Development Bank
-
-Jakarta, Indonesia
-
-2023-2024
-
-::: concise
-- Estimating the impact of tobacco taxes in Indonesia
-- Work closely with ADB and John Hopkins University
-- Presented at *Transforming Public Health Through Strategic Taxation* ([ADB event](https://www.adb.org/news/events/transforming-public-health-through-strategic-taxation), [event page](https://events.development.asia/learning-events/transforming-public-health-through-strategic-taxation))
-:::
-
-### Lead Economist
-
-Center for Indonesian Policy Studies
-
-Jakarta, Indonesia
+N/A
 
 2022
 
-::: concise
-- Lead a project on designing RCEP strategic implementation for the Indonesian government.
-- Collaboration with Prospera
-:::
-
-Grants/Prizes {data-icon=award data-concise=true}
---------------------------------------------------------------------------------
-
-### BI Research Grant
-
-Research grant from Bank Indonesia on a paper (with Pane and Massie) exploring global uncertainty and Indonesian provincial economy
-
-Jakarta, Indonesia
-
-2025
-
-### Templeton World Charity Foundation (TWCF)
-
-A research grant for CIPS paper series on the impact of trade on Indonesian human flourishing
-
-Jakarta, Indonesia
-
-2023-2024
-
-### Hadi Soesastro Prize (HSP)
-
-Awarded by the Australian government to be used for research in Indonesian development
-
-Canberra, Australia
-
-2019

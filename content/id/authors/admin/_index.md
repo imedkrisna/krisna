@@ -13,13 +13,13 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Tenaga Ahli Madya
+role: Ekonom
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
   - name: Dewan Ekonomi Nasional
-  - name: Politeknik APP Jakarta
-    url: "https://poltekapp.ac.id/"
+  - name: Universitas Indonesia
+    url: "https://feb.ui.ac.id"
   - name: Center for Indonesian Policy Studies
     url: "https://www.cips-indonesia.org/team/dr.-krisna-gupta?lang=id"
 
@@ -59,20 +59,20 @@ education:
     date_end: 2014-06-30
 
 work:
-  - position: Tenaga Ahli Madya
+  - position: Tenaga Ahli Madya (Advisor)
     company_name: Dewan Ekonomi Nasional
     company_url: ''
     company_logo: ''
     date_start: 2025-08-01
     date_end: ''
-    summary: Public policy advisor in economic development, focusing on trade and investment policies.
+    summary: Ekonom dan koordinator riset DEN Economic Lab. Pemodelan CGE dan makroekonomi; analisis kebijakan perdagangan, industri, dan fiskal.
   - position: Dosen
     company_name: Universitas Indonesia
     company_url: 'https://feb.ui.ac.id'
     company_logo: ''
     date_start: 2022-07-01
     date_end: ''
-    summary: International Economics
+    summary: Ekonomi internasional, keuangan internasional, dan perekonomian Asia Tenggara
   - position: Dosen
     company_name: Politeknik APP Jakarta
     company_url: 'https://politekapp.ac.id'
@@ -106,18 +106,22 @@ work:
 skills:
   - name: Technical Skills
     items:
-      - name: R
-        description: ''
-        percent: 80
-        icon: devicon/r
       - name: Stata
         description: ''
         percent: 90
         icon: chart-bar
-      - name: Bernyanyi
+      - name: R
         description: ''
-        percent: 100
-        icon: musical-note
+        percent: 80
+        icon: devicon/r
+      - name: Python
+        description: ''
+        percent: 80
+        icon: devicon/python
+      - name: GEMPACK (CGE)
+        description: ''
+        percent: 80
+        icon: calculator
 
 languages:
   - name: Indonesian
@@ -143,6 +147,6 @@ awards:
     summary: Bantuan finansial dari pemerintah Australia untuk mahasiswa S3 penerima Australia Awards Indonesia. Diberikan untuk 2 orang per tahun.
 ---
 
-Nama saya Krisna, sering dipanggil juga Imed. Saya adalah Tenaga Ahli Madya di Dewan Ekonomi Nasional. Riset saya tentang dampak kebijakan perdagangan dan investasi terhadap pertumbuhan sektor manufaktur di Indonesia. Saya menggunakan metode persamaan linear struktural seperti GTAP, tapi juga menggunakan berbagai teknik ekonometrika seperti *gravity models*.
+Nama saya Krisna, sering dipanggil juga Imed. Saya adalah ekonom di Dewan Ekonomi Nasional dengan jabatan Tenaga Ahli Madya. Riset saya tentang dampak kebijakan perdagangan dan investasi terhadap pertumbuhan sektor manufaktur di Indonesia. Saya menggunakan metode persamaan linear struktural seperti GTAP, tapi juga menggunakan berbagai teknik ekonometrika seperti *gravity models*.
 
 Saya saat ini mengajar Program Sarjana Ilmu Ekonomi Universitas Indonesia. Saya juga adalah mitra senior di Center for Indonesian Policy Studies. Saya cukup aktif berkontribusi menulis di media massa seperti Kompas, Jakarta Post, dan East Asia Forum.
