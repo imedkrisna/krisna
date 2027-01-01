@@ -18,7 +18,7 @@ image:
 projects: []
 ---
 
-Together with [Rizki Siregar](https://scholar.google.com/citations?user=RxSIqXMAAAAJ) and [Riandy Laksono](https://scholar.google.com/citations?user=kPH8hCQAAAAJ), I recently published a [Survey of Recent Developments](https://doi.org/10.1080/00074918.2025.2588819) in the Bulletin of Indonesian Economic Studies (BIES). In that paper, we paint a rather pessimistic picture of the Indonesian economy, particularly on the fiscal side.
+Together with [Rizki Siregar](https://scholar.google.com/citations?user=RxSIqXMAAAAJ) and [Riandy Laksono](https://scholar.google.com/citations?user=kPH8hCQAAAAJ), I recently published a [Survey of Recent Developments](https://doi.org/10.1080/00074918.2026.2638632) in the Bulletin of Indonesian Economic Studies (BIES). In that paper, we paint a rather pessimistic picture of the Indonesian economy, particularly on the fiscal side.
 
 Unfortunately, due to word count constraints, there were several graphs we couldn't include in the paper. This post supplements the narrative in our paper with additional visualizations. The data comes from the IMF's [Public Finances in Modern History](https://www.imf.org/external/datamapper/datasets/FPP) database.
 
@@ -74,4 +74,4 @@ In our paper, we make two recommendations. First, **fiscal consolidation** remai
 
 Second, and more fundamentally: Indonesia must seriously improve its **tax collection capacity**. With a tax ratio still hovering around 10%, Indonesia simply doesn't have enough fiscal space to fund ambitious development programs — let alone Vision 2045. Without substantive tax reform — from broadening the tax base, improving compliance, to reducing ineffective incentives — fiscal space will continue to narrow, and the quality of government spending will keep deteriorating.
 
-Our full paper is available [here](https://doi.org/10.1080/00074918.2025.2588819).
+Our full paper is available [here](https://doi.org/10.1080/00074918.2026.2638632).

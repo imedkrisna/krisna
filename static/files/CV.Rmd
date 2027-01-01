@@ -155,6 +155,7 @@ Selected Research and Publications {data-icon=laptop}
 
 ### Journal articles and book chapters
 
+- Yusuf, Arief Anshory, Krisna Gupta, M. Firman Hidayat, Devy Pratiwi and Bambang Indra Ismaya. (2026). [Feeding a Nation: Regional Food Prices, Welfare, and Trade Regimes under Indonesia's Free Nutritious Meals Program](https://doi.org/10.1016/j.rspp.2026.100372). *Regional Science Policy & Practice*, 100372.
 - Gupta, Krisna, Riandy Laksono and Rizki N. Siregar. (2026). [Prabowonomics: Can Indonesia Really Grow at 8%?](https://doi.org/10.1080/00074918.2026.2638632) *Bulletin of Indonesian Economic Studies*.
 - Gupta, Krisna, Arianto A. Patunru and Paul Gretton. (2025). [Projecting the Long-Run Impact of an Economic Reform: The Case of the Indonesian Omnibus Law](https://doi.org/10.1111/apel.12428). *Asian-Pacific Economic Literature*, 39(1), 102-130.
 - Gupta, Krisna and Radityo Dharmaputra. (2026). Indonesia in BRICS: Between Economic Diversification and Personalised Politics. In *ASEAN Goes BRICS*, Friedrich Naumann Stiftung.
@@ -167,7 +168,6 @@ N/A
 
 - Gupta, Krisna, Timothy Ginting and Meizahra Afidatie. (2026). [Forecasting Indonesian National and Provincial GDP Using Nighttime Light Index](https://dewanekonomi.go.id/publikasi/forecasting-indonesian-national-and-provincial-gdp-using-nighttime-light-index). *DEN Working Paper* No. 3.
 - Mansur, Alfan, Krisna Gupta and Timothy Ginting. (2026). [The Asymmetric Wealth Effect: Evidence from Stock Market Crashes and Retail Consumption in Indonesia](https://github.com/den-econ/wealth-effect). *DEN Working Paper* No. 5.
-- Gupta, Krisna, Deasy Pane and Donny Pasaribu. (2022). [The Advent of a New Trade Governance after the Omnibus Law: Neraca Komoditas](https://www.cips-indonesia.org/neraca-komoditas-policy-paper). *CIPS Policy Paper* No. 47.
 
 N/A
 

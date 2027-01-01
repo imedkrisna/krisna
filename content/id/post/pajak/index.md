@@ -18,7 +18,7 @@ image:
 projects: []
 ---
 
-Saya bersama [Rizki Siregar](https://scholar.google.com/citations?user=RxSIqXMAAAAJ) dan [Riandy Laksono](https://scholar.google.com/citations?user=kPH8hCQAAAAJ) baru saja menerbitkan [Survey of Recent Developments](https://doi.org/10.1080/00074918.2025.2588819) di jurnal Bulletin of Indonesian Economic Studies (BIES). Di paper tersebut, kami menggambarkan situasi ekonomi Indonesia yang cukup pesimistis, terutama dari sisi fiskal.
+Saya bersama [Rizki Siregar](https://scholar.google.com/citations?user=RxSIqXMAAAAJ) dan [Riandy Laksono](https://scholar.google.com/citations?user=kPH8hCQAAAAJ) baru saja menerbitkan [Survey of Recent Developments](https://doi.org/10.1080/00074918.2026.2638632) di jurnal Bulletin of Indonesian Economic Studies (BIES). Di paper tersebut, kami menggambarkan situasi ekonomi Indonesia yang cukup pesimistis, terutama dari sisi fiskal.
 
 Sayangnya, karena keterbatasan *word count*, ada beberapa grafik yang tidak bisa kami masukkan ke dalam paper. Post ini saya tulis untuk melengkapi narasi di paper kami dengan visualisasi tambahan. Datanya dari database [Public Finances in Modern History](https://www.imf.org/external/datamapper/datasets/FPP) milik IMF.
 
@@ -74,4 +74,4 @@ Di paper kami, kami merekomendasikan dua hal. Pertama, **konsolidasi fiskal** te
 
 Kedua, dan ini yang lebih fundamental: Indonesia harus serius meningkatkan **kapabilitas pengumpulan pajak**. Dengan *tax ratio* yang masih berkutat di 10%, Indonesia tidak punya cukup ruang untuk mendanai program-program pembangunan yang ambisius — apalagi Visi 2045. Tanpa reformasi pajak yang substantif — mulai dari perluasan basis pajak, peningkatan kepatuhan, hingga pengurangan insentif yang tidak efektif — ruang fiskal akan terus menyempit, dan kualitas belanja pemerintah akan terus tergerus.
 
-Paper lengkap kami bisa diakses di [sini](https://doi.org/10.1080/00074918.2025.2588819).
+Paper lengkap kami bisa diakses di [sini](https://doi.org/10.1080/00074918.2026.2638632).
