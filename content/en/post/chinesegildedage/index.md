@@ -85,7 +85,11 @@ Our conversations about corruption are usually about amounts: how many trillions
 
 This connects to [industrial policy]({{< relref "/post/Kembalinya-Kebijakan-Industri" >}}). The more permits, quotas, and facilities the government hands out, the higher the price of access. So the question isn't only which industries to support, but also who chooses, using what criteria, what the return is (and how much), and when the support gets withdrawn.
 
-In the book itself, Indonesia's corruption structure is actually the same as China's. But we don't seem to be catching up with China, do we? Maybe there are other factors? Either way, read it carefully. It doesn't mean China advanced BECAUSE OF that corruption structure. No corruption is still better. The point is only to debunk the idea that corruption necessarily holds back growth on paper.
+In the book itself, Indonesia's corruption structure is actually the same as China's. But we don't seem to be catching up with China, do we? Maybe there are other factors?
+
+I'm skeptical about _access money_ in Indonesia myself. Sure, privileges like National Strategic Project (PSN) status may help, as in the case of downstreaming. But we don't have the competition China has, whether between firms, between cities, or between officials. Without competition, _access money_ may be just rent seeking, which makes it similar to _grand theft_. But that's just my take and I could be wrong. What do you think?
+
+Either way, read it carefully. It doesn't mean China advanced BECAUSE OF that corruption structure. No corruption is still better. The point is only to debunk the idea that corruption necessarily holds back growth on paper.
 
 The book itself is a good read, even though it's academic. If you only have time for one chapter, read the one that dissects the four kinds of corruption. After that, every time you read corruption news, you'll automatically ask: which kind is this one?
 

@@ -85,7 +85,11 @@ Obrolan korupsi kita biasanya soal jumlah: kerugian negara berapa triliun, skor 
 
 Ini nyambung ke [kebijakan industri]({{< relref "/post/Kembalinya-Kebijakan-Industri" >}}). Makin banyak izin, kuota, dan fasilitas yang dibagikan pemerintah, makin mahal harga sebuah akses. Jadi pertanyaannya bukan cuma industri mana yang mau didukung, tapi juga siapa yang milih, pakai kriteria apa, Returnnya apa (dan berapa), dan kapan dukungannya dicabut.
 
-Di bukunya sendiri, struktur korupsi Indonesia sebenernya sama dengan Tiongkok. Tapi kok kayaknya kita belum terlihat mengejar China yah? Mungkin ada faktor lain? Yang jelas, harus  hati-hati bacanya ya. Ga berarti bahwa majunya Tiongkok itu BERKAT si struktur korupsinya. Ga korupsi tetap lebih baik. Hanya saja ini mau debunk bahwa korupsi ga serta merta menahan growth di atas kertas.
+Di bukunya sendiri, struktur korupsi Indonesia sebenernya sama dengan Tiongkok. Tapi kok kayaknya kita belum terlihat mengejar China yah? Mungkin ada faktor lain?
+
+Saya sendiri skeptis sama _access money_ di Indonesia. Oke lah, privilese kayak status Proyek Strategis Nasional (PSN) mungkin membantu, seperti di kasus hilirisasi. Tapi kita ga punya kompetisi seketat di Tiongkok, baik antarperusahaan, antarkota, maupun antarpejabat. Tanpa kompetisi, _access money_ bisa jadi cuma _rent seeking_, dan ujungnya mirip _grand theft_. Tapi ini pendapat saya aja dan bisa salah. Menurut kamu gimana?
+
+Yang jelas, harus  hati-hati bacanya ya. Ga berarti bahwa majunya Tiongkok itu BERKAT si struktur korupsinya. Ga korupsi tetap lebih baik. Hanya saja ini mau debunk bahwa korupsi ga serta merta menahan growth di atas kertas.
 
 Bukunya sendiri enak dibaca, meskipun akademik. Kalau sempat baca satu bab aja, baca bagian yang membedah empat jenis korupsi itu. Habis itu, tiap baca berita korupsi, pasti otomatis nanya: ini yang jenis mana ya?
 
