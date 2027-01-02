@@ -18,11 +18,21 @@ image:
 projects: []
 ---
 
-Salah satu buku yang saya selesaikan di 2026 adalah [*China's Gilded Age: The Paradox of Economic Boom and Vast Corruption*](https://www.amazon.com/dp/1108478603) karya Yuen Yuen Ang. Kalau ga mau beli, kata [situs penulisnya](https://www.yuenyuenang.org/china-gilded-age) buku ini sekarang open access dan bisa diunduh gratis di Cambridge University Press.
+Salah satu buku yang saya selesaikan di 2026 adalah [*China's Gilded Age: The Paradox of Economic Boom and Vast Corruption*](https://www.amazon.com/dp/1108478603) karya Yuen Yuen Ang. Saya beli dari Amazon waktu itu, tapi sekarang kata [situs penulisnya](https://www.yuenyuenang.org/china-gilded-age) buku ini udah open access dan bisa diunduh gratis di Cambridge University Press. Ya Allah kenapa saya beli waktu itu. Dolar pula.
 
-Pertanyaannya simpel tapi ganggu. Kita diajarin bahwa korupsi itu buruk buat pertumbuhan. Tapi Tiongkok korupsinya banyak dan tumbuhnya cepat selama puluhan tahun. Kok bisa?
+Pertanyaannya simpel. Kita diajarin bahwa korupsi itu buruk buat pertumbuhan. Tapi Tiongkok korupsinya banyak dan tumbuhnya cepat selama puluhan tahun. Kok bisa?
 
-Jawaban gampangnya ada dua: Tiongkok itu pengecualian, atau korupsi sebenernya ga seburuk itu. Ang ga ambil dua-duanya. Menurut dia pertanyaannya yang kurang pas. Kita keburu nanya "seberapa banyak korupsinya", padahal harusnya nanya juga "korupsi yang jenis apa".
+Grafik di bawah ini membandingkan persepsi korupsi di 2012 (skor _Corruption Perceptions Index_ alias CPI, makin ke kanan makin bersih) dengan pertumbuhan PDB riil per kapita 2012-2024. Dua-duanya sudah dikontrol pakai PDB per kapita PPP tahun 2012,[^1] karena negara miskin biasanya tumbuh lebih cepat dan skor korupsinya lebih jelek.
+
+
+    
+![png](index_files/index_2_0.png)
+    
+
+
+Garisnya nyaris datar. Jadi untuk negara yang titik awalnya sama kaya, yang lebih bersih ga jelas-jelas tumbuh lebih cepat. Tiongkok sendiri tumbuh sekitar 4 poin persen per tahun di atas garis, padahal skor CPI-nya biasa aja.
+
+Ada 2 kemungkinan: Tiongkok itu pengecualian, atau korupsi sebenernya ga seburuk itu. Ang ga ambil dua-duanya. Menurut dia pertanyaannya yang kurang pas. Kita keburu nanya "seberapa banyak korupsinya", padahal harusnya nanya juga "korupsi yang jenis apa".
 
 ## Empat jenis korupsi
 
@@ -84,3 +94,5 @@ Ini nyambung ke [kebijakan industri]({{< relref "/post/Kembalinya-Kebijakan-Indu
 [TODO Krisna: ada contoh Indonesia yang mau dimasukin?]
 
 Bukunya sendiri enak dibaca, meskipun akademik. Kalau sempat baca satu bab aja, baca bagian yang membedah empat jenis korupsi itu. Habis itu, tiap baca berita korupsi, pasti otomatis nanya: ini yang jenis mana ya?
+
+[^1]: Caranya: pertumbuhan PDB riil per kapita (rata-rata per tahun, 2012-2024) diregres dulu pada log PDB per kapita PPP tahun 2012, lalu diambil residualnya, yaitu bagian pertumbuhan yang ga bisa dijelaskan oleh pendapatan awal. Residual ini ditambah lagi dengan rata-rata pertumbuhan semua negara supaya satuannya tetap persen per tahun. Itulah sumbu Y-nya. Skor CPI di sumbu X diperlakukan sama. Kemiringan garisnya jadi persis sama dengan koefisien CPI di regresi pertumbuhan yang mengontrol log PDB awal (teorema Frisch-Waugh-Lovell): 0,02 dengan p-value 0,20 dari 167 negara. Ini korelasi, bukan sebab-akibat. Data CPI dari Transparency International lewat [Our World in Data](https://ourworldindata.org/grapher/ti-corruption-perception-index), PDB dari [World Bank](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD).
