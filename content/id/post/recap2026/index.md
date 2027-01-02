@@ -43,7 +43,7 @@ Tahun ini paper saya bareng 2 sohib saya, Riandy Laksono dan Rizki Siregar, terb
 
 Paper ini lumayan beranak jadi media lain juga. Misalnya, kami sempat [ngobrolin paper ini](https://crawford.anu.edu.au/event/prabowonomics-can-indonesia-really-grow-8) di IG live Forum Kajian Pembangunan bulan Maret. Paper ini juga membawa saya ke dua podcast: [The SABRI Podcast](https://youtu.be/jQ4k8DiBF50), yang membahas apakah Prabowonomics adalah arah baru ekonomi Indonesia, dan [Podcast Warteg Economist](https://youtu.be/11jGrWhBKYI) dari CIPS Learning Hub, yang judulnya lebih nyelekit: "Mahzab Ekonomi Realistis, atau Hanya Omon-Omon?" Si Riandy juga masih aktif bahas _aftermath_ dari tulisan itu, misalnya di [Jakarta Post oped ini](https://www.thejakartapost.com/opinion/2026/12/30/the-paradox-of-prabowonomics-state-power-vs-faster-growth)
 
-Agak rame memang artikel ini. Mungkin karena judulnya? Hahaha. Awalnya kami ga ada niatan menjudulkan "Prabowonomics", tapi salah satu reviewer ngusulin judul itu. Per hari ini udah 8931 yg baca, top most read tahun ini [so far](https://www.tandfonline.com/action/showMostReadArticles?journalCode=cbie20) wkwk. Kamu ikut baca juga yah!
+Agak rame memang artikel ini. Mungkin karena judulnya? Hahaha. Awalnya kami ga ada niatan menjudulkan "Prabowonomics", tapi salah satu reviewer ngusulin judul itu. Per hari ini udah 8931 yg baca, top most read tahun ini [so far](https://www.tandfonline.com/action/showMostReadArticles?journalCode=cbie20) wkwk. Kamu [ikut baca](https://www.tandfonline.com/doi/full/10.1080/00074918.2026.2638632) juga yah!
 
 ![top most read!](pic1.png)
 

@@ -43,7 +43,7 @@ My paper with two good friends, Riandy Laksono and Rizki Siregar, came out in th
 
 The paper had quite a few offspring in other media. We [talked about it](https://crawford.anu.edu.au/event/prabowonomics-can-indonesia-really-grow-8) on Forum Kajian Pembangunan's IG live in March. It also got me onto two podcasts: [The SABRI Podcast](https://youtu.be/jQ4k8DiBF50), on whether Prabowonomics is a new direction for the Indonesian economy, and CIPS Learning Hub's [Warteg Economist Podcast](https://youtu.be/11jGrWhBKYI), with a more cutting title that translates roughly as "A Realistic School of Economics, or Just Empty Talk?" Riandy is also still writing about the aftermath, for example in [this Jakarta Post op-ed](https://www.thejakartapost.com/opinion/2026/12/30/the-paradox-of-prabowonomics-state-power-vs-faster-growth).
 
-The article did get quite a bit of attention. Maybe it's the title? Hahaha. We never planned to call it "Prabowonomics", but one of the reviewers suggested it. As of today it has 8,931 views, the journal's most read article of the past year [so far](https://www.tandfonline.com/action/showMostReadArticles?journalCode=cbie20), hahaha. Go read it too!
+The article did get quite a bit of attention. Maybe it's the title? Hahaha. We never planned to call it "Prabowonomics", but one of the reviewers suggested it. As of today it has 8,931 views, the journal's most read article of the past year [so far](https://www.tandfonline.com/action/showMostReadArticles?journalCode=cbie20), hahaha. Go [read it](https://www.tandfonline.com/doi/full/10.1080/00074918.2026.2638632) too!
 
 ![top most read!](pic1.png)
 
