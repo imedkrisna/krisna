@@ -22,7 +22,7 @@ Salah satu buku yang saya selesaikan di 2026 adalah [*China's Gilded Age: The Pa
 
 Pertanyaannya simpel. Kita diajarin bahwa korupsi itu buruk buat pertumbuhan. Tapi Tiongkok korupsinya banyak dan tumbuhnya cepat selama puluhan tahun. Kok bisa?
 
-Grafik di bawah ini membandingkan persepsi korupsi di 2012 (skor _Corruption Perceptions Index_ alias CPI, makin ke kanan makin bersih) dengan pertumbuhan PDB riil per kapita 2012-2024. Dua-duanya sudah dikontrol pakai PDB per kapita PPP tahun 2012,[^1] karena negara miskin biasanya tumbuh lebih cepat dan skor korupsinya lebih jelek.
+Grafik di bawah ini membandingkan persepsi korupsi di 2012 (skor _Corruption Perceptions Index_ alias CPI, makin ke kanan makin bersih) dengan pertumbuhan PDB riil per kapita 2012-2024. Dua-duanya sudah dikontrol pakai PDB per kapita PPP tahun 2012[^1], karena negara yg lebih miskin biasanya tumbuh lebih cepat dan skor korupsinya lebih jelek.
 
 
     
@@ -30,38 +30,48 @@ Grafik di bawah ini membandingkan persepsi korupsi di 2012 (skor _Corruption Per
     
 
 
-Garisnya nyaris datar. Jadi untuk negara yang titik awalnya sama kaya, yang lebih bersih ga jelas-jelas tumbuh lebih cepat. Tiongkok sendiri tumbuh sekitar 4 poin persen per tahun di atas garis, padahal skor CPI-nya biasa aja.
+Garisnya nyaris datar. Dengan PDB PPP dikontrol, yang lebih bersih ga jelas-jelas tumbuh lebih cepat. Tiongkok sendiri tumbuh sekitar 4 poin persen per tahun di atas garis, padahal skor CPI-nya biasa aja.
 
-Ada 2 kemungkinan: Tiongkok itu pengecualian, atau korupsi sebenernya ga seburuk itu. Ang ga ambil dua-duanya. Menurut dia pertanyaannya yang kurang pas. Kita keburu nanya "seberapa banyak korupsinya", padahal harusnya nanya juga "korupsi yang jenis apa".
+Ada 2 kemungkinan: Tiongkok itu pengecualian, atau korupsi sebenernya ga seburuk itu. Nah, di buku ini, Ang ga ambil dua-duanya. Menurut dia pertanyaannya yang kurang pas. Kita keburu nanya "seberapa banyak korupsinya", padahal harusnya nanya juga "korupsi yang jenis apa".
 
 ## Empat jenis korupsi
 
-Definisi yang biasa dipakai orang adalah penyalahgunaan jabatan publik untuk keuntungan pribadi. Ang membelah definisi ini pakai dua pertanyaan. Pelakunya elite atau petugas biasa? Lalu, ini pencurian sepihak atau ada pertukaran dengan pihak lain?
+Kritik Ang [soal CPI](https://www.u4.no/blog/the-unbundled-corruption-index). Pertama, CPI terlalu broad dan terlalu menggeneralisir dampak dari korupsi. Menurut Ang, korupsi punya efek berbeda ke suatu negara tergantung jenis korupsinya. Kedua, CPI terlalu fokus ke korupsi terkait penyuapan dan pencurian aset negara/APBN yang sering terjadi di negara miskin. CPI ga bahas sama sekali soal "exchanges of wealth" yang lebih politik, yang bisa jadi dianggap legal di banyak negara maju.
+
+Karena itu, Ang propose 4 jenis korupsi berdasarkan 2 kriteria: (1) siapa yang melakukannya, dan (2) apakah ada "pertukaran" atau murni malak.
 
 | | Pencurian | Pertukaran |
 |---|---|---|
 | **Petugas biasa** | _Petty theft_: pungli, polisi ngantongin uang tilang | _Speed money_: uang pelicin biar urusan cepat kelar |
 | **Elite** | _Grand theft_: pejabat menggasak kas negara | _Access money_: pengusaha kasih imbalan besar ke pejabat tinggi demi privilese |
 
-Efeknya ke ekonomi juga beda-beda, dan Ang pakai analogi obat-obatan. Dua jenis pencurian itu racun. Duitnya hilang, ga ada yang dapat apa-apa selain malingnya. _Speed money_ itu obat pereda nyeri: birokrasi ribetnya jadi agak ga kerasa, tapi penyakitnya ga sembuh.
+Efeknya ke ekonomi juga beda-beda, dan Ang pakai analogi obat-obatan. Dua jenis pencurian itu racun. Duitnya hilang, ga ada yang dapat apa-apa selain malingnya. Pure zero-sum game. _Speed money_ itu obat pereda nyeri: mengurangi dampak ribetnya birokrasi, tapi penyakitnya ga sembuh.
 
 Nah, _access money_ itu steroid. Ototnya beneran jadi. Pengusaha yang bayar dapat tanah, izin, kontrak, atau kredit murah, jadi dia semangat investasi. Pejabatnya juga semangat karena ikut kebagian. Ekonominya tumbuh. Tapi seperti steroid, efek sampingnya numpuk di belakang.
 
-## Kenapa Tiongkok bisa tumbuh
+### _Unbundled Corruption Index_
+
+Supaya empat jenis tadi bisa diukur, Ang bikin [_Unbundled Corruption Index_](https://www.u4.no/blog/the-unbundled-corruption-index) (UCI). "Unbundled" artinya dipreteli: korupsi ga lagi dibundel jadi satu angka.
+
+Bentuknya survei persepsi ke para ahli di 15 negara, termasuk Indonesia. Respondennya ga ditanya hal abstrak semacam "seberapa korup negara ini?", tapi dikasih cerita pendek, misalnya pengusaha yang dekat sama pejabat kuat, membiayai keluarganya, lalu dapat monopoli proyek konstruksi publik. Pertanyaannya: skenario kayak gini seberapa umum di negara tersebut? Mereka juga ga diminta menilai itu korupsi atau bukan, jadi hal yang legal pun tetap bisa kehitung.
+
+Tiap jenis korupsi diberi skor sampai 10 (makin tinggi makin parah), lalu dijumlah jadi skor total maksimal 40. Yang dilihat bukan cuma totalnya, tapi juga komposisinya: jenis mana yang dominan. Di Tiongkok yang dominan _access money_, sementara di India _speed money_. Dibanding Rusia, Tiongkok sama-sama penuh kronisme, tapi tiga jenis korupsi lainnya, yang langsung mencekik pertumbuhan, lebih rendah.
+
+Tapi ini tetap ukuran persepsi, dan Ang sendiri menyebutnya masih prototipe.
+
+## Dampaknya ke pertumbuhan Tiongkok
 
 Menurut Ang, sejak reformasi, korupsi di Tiongkok bergeser. Pencurian dan pungli makin terkendali, sementara _access money_ makin dominan.
 
-Yang menurut saya paling menarik adalah soal insentif. Gaji resmi pejabat di sana kecil, tapi tunjangan dan fasilitasnya bergerak seiring penerimaan daerahnya. Jadi buat pejabat daerah, memeras pengusaha sampai bangkrut itu rugi. Lebih untung kalau pengusahanya gede dan dia dapat bagian. Mirip bagi hasil. Ekonom mungkin langsung inget _stationary bandit_-nya Mancur Olson: bandit yang menetap punya alasan untuk bikin korbannya makmur.
+Yang menurut saya paling menarik adalah soal insentif. Gaji resmi pejabat di sana kecil, tapi tunjangan dan fasilitasnya bergerak mengikuti penerimaan daerahnya. Jadi buat pejabat daerah, memeras pengusaha sampai bangkrut itu rugi. Lebih untung kalau pengusahanya gede dan dia dapat bagian. Sebenernya mirip bagi hasil. Ekonom mungkin langsung inget _stationary bandit_-nya Mancur Olson: bandit yang menetap punya alasan untuk bikin korbannya makmur.
 
-Makanya ada pejabat yang korup sekaligus kompeten. Ang membahas Bo Xilai di Chongqing dan Ji Jianye di Nanjing. Mereka bangun kota, narik investor, ngejar target, dan di saat yang sama memperkaya diri dan kroninya. Korupsi dan kinerjanya ga saling meniadakan. Malah satu paket.
+Makanya ada pejabat yang korup sekaligus kompeten. Ang membahas Bo Xilai di Chongqing dan Ji Jianye di Nanjing. Mereka bangun kota, narik investor, ngejar target, dan di saat yang sama memperkaya diri dan kroninya. Korupsi dan kinerjanya ga saling meniadakan. Malah satu paket jadinya: Access Money menghasilkan elit yang korup DAN kompeten.
 
-## Terus masalahnya apa?
+Tapi kalau tumbuh ya bagus dong? Masalahnya apa?
 
-Kalau tumbuh, kenapa harus pusing?
+Karena _access money_ ngubah siapa yang dapat apa. Modal mengalir ke yang punya koneksi, belum tentu ke yang paling produktif. Di Tiongkok, banyak yang larinya ke properti, karena tanah dikuasai negara dan pejabat yang nentuin siapa yang dapat. Ujungnya pertumbuhan yang timpang, utang, dan gedung-gedung yang ga ada penghuninya (ingat evergrande?)
 
-Karena _access money_ ngubah siapa yang dapat apa. Modal mengalir ke yang punya koneksi, belum tentu ke yang paling produktif. Di Tiongkok, banyak yang larinya ke properti, karena tanah dikuasai negara dan pejabat yang nentuin siapa yang dapat. Ujungnya pertumbuhan yang timpang, utang, dan gedung-gedung yang ga ada penghuninya.
-
-Dan ini ga kelihatan di angka pertumbuhan. Justru angkanya bagus. Baru ketahuan waktu steroidnya abis.
+Dan ini ga kelihatan di angka pertumbuhan. Justru angkanya bagus karena investasi jalan terus. Baru ketahuan waktu [steroidnya abis](https://carnegieendowment.org/china-financial-markets/2026/04/is-chinas-high-quality-investment-output-economically-viable).
 
 ## Bukan cuma Tiongkok
 
@@ -71,27 +81,15 @@ Bedanya, di Amerika _access money_-nya lama-lama jadi rapi: lobi, dana kampanye,
 
 Ini bagian yang bikin saya mikir paling lama. Kalau definisi korupsi kita adalah "melanggar hukum", maka cara paling gampang menurunkan korupsi adalah mengubah hukumnya. Yang tadinya suap jadi prosedur. Padahal pertukaran kuasa dan duitnya sama. Hanya karena suatu aksi itu legal, belum tentu bukan korupsi.
 
-Ini juga alasan kenapa Ang mengkritik indeks seperti _Corruption Perceptions Index_ (CPI), yang meringkas semuanya jadi satu angka. Negara maju skornya bagus karena pungli dan malingnya sedikit. _Access money_-nya ga begitu kebaca. Dia bikin tandingannya, _Unbundled Corruption Index_, yang mengukur keempat jenis korupsi secara terpisah di 15 negara.
-
-## Yang bikin saya agak ragu
-
-Saya suka kerangkanya, tapi ada beberapa catatan.
-
-Pertama, indeksnya tetap berbasis persepsi ahli. Lebih rinci dari CPI, tapi masalah dasarnya sama: yang diukur adalah apa yang orang kira terjadi.
-
-Kedua, sebab-akibatnya. Tiongkok tumbuh bersama _access money_, tapi apa tumbuh _karena_ itu? Bisa jadi dia tumbuh karena hal lain, lalu _access money_ ikut membesar karena makin banyak kue yang bisa dibagi. Ga ada Tiongkok kembaran tanpa _access money_ buat dibandingin.
-
-Ketiga, kalau lobi yang legal ikut masuk, batasnya di mana? Semua kebijakan pasti ada yang diuntungkan dan ada yang melobi. Ekonom punya istilah _rent-seeking_ untuk ini, dan kadang saya ga yakin bedanya dengan _access money_ apa.
+Ini juga alasan kenapa indeks seperti _Corruption Perceptions Index_ (CPI) bisa menyesatkan. Negara maju skornya bagus karena pungli dan malingnya sedikit. _Access money_-nya ga begitu kebaca.
 
 ## Buat Indonesia?
 
 Ang ga nulis buku ini buat kita, tapi susah bacanya tanpa kepikiran rumah sendiri.
 
-Obrolan korupsi kita biasanya soal jumlah: kerugian negara berapa triliun, skor CPI naik apa turun. Itu penting, tapi cenderung menangkap jenis pencurian. _Access money_ sering ga meninggalkan kerugian negara yang gampang dihitung. Izinnya keluar, pabriknya berdiri, PDB-nya naik. Yang hilang adalah perusahaan lain yang mungkin lebih bagus tapi ga kenal siapa-siapa.
+Obrolan korupsi kita biasanya soal jumlah: kerugian negara berapa triliun, skor CPI naik apa turun. Itu penting, tapi cenderung menangkap jenis pencurian. _Access money_ sering ga meninggalkan kerugian negara yang gampang dihitung. Izinnya keluar, pabriknya (termasuk dapur dan koperasi) berdiri, PDB-nya naik. Tapi returnnya gimana?
 
-Ini nyambung ke [kebijakan industri]({{< relref "/post/Kembalinya-Kebijakan-Industri" >}}). Makin banyak izin, kuota, dan fasilitas yang dibagikan pemerintah, makin mahal harga sebuah akses. Jadi pertanyaannya bukan cuma industri mana yang mau didukung, tapi juga siapa yang milih, pakai kriteria apa, dan kapan dukungannya dicabut.
-
-[TODO Krisna: ada contoh Indonesia yang mau dimasukin?]
+Ini nyambung ke [kebijakan industri]({{< relref "/post/Kembalinya-Kebijakan-Industri" >}}). Makin banyak izin, kuota, dan fasilitas yang dibagikan pemerintah, makin mahal harga sebuah akses. Jadi pertanyaannya bukan cuma industri mana yang mau didukung, tapi juga siapa yang milih, pakai kriteria apa, Returnnya apa (dan berapa), dan kapan dukungannya dicabut.
 
 Bukunya sendiri enak dibaca, meskipun akademik. Kalau sempat baca satu bab aja, baca bagian yang membedah empat jenis korupsi itu. Habis itu, tiap baca berita korupsi, pasti otomatis nanya: ini yang jenis mana ya?
 
