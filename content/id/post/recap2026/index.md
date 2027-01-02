@@ -8,7 +8,7 @@ categories: [Lain-lain]
 date: 2027-01-01T10:00:00+07:00
 lastmod: 2027-01-01T10:00:00+07:00
 featured: false
-draft: true
+draft: false
 
 image:
   caption: ""
@@ -27,7 +27,7 @@ Blog kali ini saya mau refleksi beberapa hal, yaitu buku yang udah dibaca, artik
 Tahun ini, saya menyelesaikan empat buku:
 
 - ***[Stolen Focus: Why You Can't Pay Attention](https://www.gramedia.com/products/stolen-focus-2)*, Johann Hari.** Soal kenapa kita makin susah fokus, kenapa masalahnya sistemik, dan apa maknanya bagi demokrasi. Saya tulis sedikit di [sini]({{< relref "/post/stolenfocus" >}}).
-- ***[China's Gilded Age: The Paradox of Economic Boom and Vast Corruption](https://www.amazon.com/dp/1108478603)*, Yuen Yuen Ang.** Kenapa Tiongkok bisa tumbuh cepat padahal korupsinya banyak? Kata Ang, karena jenis korupsinya beda-beda. Yang dominan di sana adalah _access money_, yaitu pengusaha membayar pejabat untuk dapat akses dan privilese. Efeknya mirip steroid: tumbuhnya cepat, tapi risikonya numpuk di belakang. Ga cuma China aja yang begini, tapi barat juga begini. Buku ini membuat kita mikir lagi definisi dari korupsi, karena hanya karena suatu aksi itu legal, belum tentu bukan korupsi.
+- ***[China's Gilded Age: The Paradox of Economic Boom and Vast Corruption](https://www.amazon.com/dp/1108478603)*, Yuen Yuen Ang.** Kenapa Tiongkok bisa tumbuh cepat padahal korupsinya banyak? Kata Ang, karena jenis korupsinya beda-beda. Yang dominan di sana adalah _access money_, yaitu pengusaha membayar pejabat untuk dapat akses dan privilese. Efeknya mirip steroid: tumbuhnya cepat, tapi risikonya numpuk di belakang. Ga cuma China aja yang begini, tapi barat juga begini. Buku ini membuat kita mikir lagi definisi dari korupsi, karena hanya karena suatu aksi itu legal, belum tentu bukan korupsi. Saya berencana nulis tentang buku ini tapi blm sempet. ntar kali ya wkwk.
 - ***[House of Huawei: Inside the Secret World of China's Most Powerful Company](https://www.periplus.com/p/9780349146508/house-of-huawei)*, Eva Dou.** Sejarah Huawei dan pendirinya, Ren Zhengfei, dari perusahaan kecil di Shenzhen sampai jadi pusat pertengkaran AS dan Tiongkok. Buku ini seru karena nyeritain bapaknya si Zhengfei juga dan bagaimana masa kecil dia ngaruh ke cara dia berpikir. Dia juga pernah di militer. Tapi cerita soal kebijakan China-nya nyaris ga ada.
 - ***[Chokepoints: American Power in the Age of Economic Warfare](https://www.periplus.com/p/9780593712979/chokepoints-american-power-in-the-age-of-economic-warfare)*, Edward Fishman.** Bagaimana AS memakai posisinya di sistem keuangan dan teknologi dunia sebagai senjata, dari sanksi Iran dan Rusia sampai pembatasan chip ke Tiongkok, dari ngelobby other governments sampai ngelobby private firms. Di situ dijelasin _chokepoints_ AS apa aja.
 
@@ -45,26 +45,34 @@ Paper ini lumayan beranak jadi media lain juga. Misalnya, kami sempat [ngobrolin
 
 Agak rame memang artikel ini. Mungkin karena judulnya? Hahaha. Awalnya kami ga ada niatan menjudulkan "Prabowonomics", tapi salah satu reviewer ngusulin judul itu. Per hari ini udah 8931 yg baca, top most read tahun ini [so far](https://www.tandfonline.com/action/showMostReadArticles?journalCode=cbie20) wkwk. Kamu ikut baca juga yah!
 
-![](pic1.png)
+![top most read!](pic1.png)
 
 Nah tulisan satu lagi adalah bab soal [Indonesia dan BRICS](https://shop.freiheit.org/#!/Publikation/2074) bareng Radityo Dharmaputra, di buku *ASEAN Goes BRICS* terbitan Friedrich Naumann Stiftung. Pertanyaannya: kenapa Indonesia gabung BRICS? Ada potensi alasan ekonominya, yaitu diversifikasi, tapi ada juga politik yang sangat personal di baliknya. Sebagai ekonom, saya biasanya cuma lihat yang pertama. Makanya saya gandeng Mas Radit buat bantuin kasi perspektif yang ke-2.
 
 ## Diklat UID
 
-Yang paling beda dari tahun ini adalah ikut [IDEAS Asia Pacific 3.0](https://www.unitedindiversity.org/), program kepemimpinan dari United in Diversity (UID) bareng MIT Sloan. Isinya orang dari pemerintah, bisnis, dan masyarakat sipil se-Asia Pasifik. Modulnya pindah-pindah: Yokohama di bulan April, kampus MIT Boston di bulan Juni, Bali di bulan Agustus, dan ditutup di Jakarta akhir November.
+Yang paling beda dari tahun ini adalah ikut [IDEAS Asia Pacific 3.0](https://www.unitedindiversity.org/), program kepemimpinan dari United in Diversity (UID) bareng MIT Sloan. Isinya orang dari pemerintah, bisnis, dan masyarakat sipil se-Asia Pasifik. Modulnya pindah-pindah: Yokohama di bulan April, kampus MIT Boston di bulan Juni, Bali di bulan Agustus, dan ditutup di Jakarta akhir November. Diklat ini sungguh berkesan buat saya, jadi mungkin nanti saya tulis blog khusus buat diklat ini.
 
-Diklat ini intinya membahas  _Theory U_ dari Otto Scharmer. Versi singkatnya: sebuah sistem susah diubah kalau cara orang-orang di dalamnya memperhatikan dan mendengarkan tidak ikut berubah. Scharmer membedakan _social system_, yaitu struktur yang kelihatan, dengan _social soil_, yaitu kualitas hubungan antarmanusia yang menopangnya. Buat orang yang kerja di pemerintahan, ini kena banget. Koordinasi antarkementerian sering macet padahal struktur di atas kertasnya sudah benar.
+![Foto waktu di MIT Boston](pic2.jpeg)
 
-Sebagai ekonom, tentu ada bagian yang bikin saya garuk-garuk kepala. Kerangkanya normatif dan ga ada alat ukurnya. Kami juga main simulasi KTT iklim, dan saya kebagian jadi negara maju. Seru, tapi janji apa pun jadi gampang karena ga ada ongkosnya. Ga ada _skin in the game_. Kalau dipikir-pikir, jangan-jangan itu justru bagian yang paling realistis.
+Diklat ini intinya membahas  _Theory U_ dari Prof. Otto Scharmer. Versi singkatnya: sebuah sistem susah diubah kalau cara orang-orang di dalamnya memperhatikan dan mendengarkan tidak ikut berubah. Scharmer membedakan _social system_, yaitu struktur yang kelihatan, dengan _social soil_, yaitu kualitas hubungan antarmanusia yang menopangnya. Buat orang yang kerja di pemerintahan, ini kena banget. Koordinasi antarkementerian sering macet padahal struktur di atas kertasnya sudah benar.
 
-Yang paling nempel buat saya adalah sesi soal mendengarkan. Ada juga sesi di mana kami disuruh naik kereta bawah tanah Boston sambil membayangkan jadi lansia, orang tua yang bawa bayi, atau orang yang tidak bisa melihat. Saya biasa melihat orang sebagai baris di data survei, jadi latihan seperti ini lumayan menampar.
+![Foto sama Prof. Otto Scharmer](otto3.jpeg)
 
-Di program ini tiap peserta juga masuk kelompok untuk bikin _prototype_. Kelompok saya namanya Titian, sebuah platform untuk komunitas marginal. Bulan November kami sempat ngobrol dengan teman-teman DEN soal _digital public infrastructure_ (DPI) untuk perlindungan sosial.
+Ada salah satu sesi memorabel di mana kami disuruh naik kereta bawah tanah Boston sambil membayangkan jadi lansia, orang tua yang bawa bayi, atau orang yang tidak bisa melihat. Ceritanya di MIT innovatornya harus bikin people-centered design. Jadi orang yg bikin desain infrastruktur (dalam hal ini _subway_) harus ngerasain jadi orang yg difabel utk tes gedungnya ramah difabel apa engga.
 
-[TODO Krisna: Titian mau ngapain persisnya, dan gimana modul penutup di Jakarta?]
+Sebagai ekonom dan _public policy expert_, subyek kebijakan publik tampak seperti baris belaka di data survei. Kadang orang suka lupa di balik itu ya sesama manusia juga. Ngerasain sendiri bagaimana menjadi subyek yang menggunakan hasil keputusan kita sangat penting untuk bikin keputusan yang lebih baik.
 
-## 2027
+## Harapan di 2027?
 
-[TODO Krisna: harapan 2027.]
+Di 2027 saya udah lelah berharap yang muluk-muluk. Saya hanya ingin jadi orang yang lebih baik lagi. In general, saya ingin kerja lebih baik dari tahun lalu, dan bergaya hidup lebih sehat. tapi specifically dua target utama saya:
 
-Selamat tahun baru!
+Pertama, saya ingin baca lebih banyak dan online lebih sedikit wkwk (gara-gara baca Johann Hari). Hari ini saya mulai buku *[Messy Jobs: The Work That AI Cannot Reach](https://www.periplus.com/p/9798995221906)* karya Luis Garicano, Jin Li, dan Yanhui Wu, soal pekerjaan mana yang gampang digantikan AI dan mana yang susah. Moga-moga ini jadi permulaan dari baca buku lebih banyak dari tahun lalu. Saya juga pingin baca lebih banyak artikel jurnal dari tahun lalu. Jujur gw sedih krn artikel jurnal yg gw bisa baca di 2026 lalu jauh lebih dikit dari biasanya.
+
+Kedua, saya ingin bisa lebih baik lagi dalam membimbing. Saya sangat merasa kurang bimbing anak-anak skripsi dan thesis tahun ini. Saya juga ngerasa kurang effort untuk membantu meningkatkan keahlian junior-junior saya di kantor. Moga-moga tahun 2027 saya bisa berbuat lebih untuk mereka.
+
+Saya masih ingat cerita di Naruto, waktu Shikamaru main shogi(catur Jepang) sama gurunya, Asuma. Asuma pernah nanya: kalau ninja Konoha itu bidak shogi, siapa rajanya (_gyoku_)? Shikamaru awalnya ngira jawabannya Hokage. Menjelang meninggal, Asuma baru ngasih tau jawaban yg bener: rajanya adalah anak-anak Konoha, generasi berikutnya. Merekalah yang harus dilindungi. Kalau anak muda-nya kena skakmat, di situlah akhir dari sebuah bangsa.
+
+Buat saya, mahasiswa bimbingan dan junior di kantor itu ya _gyoku_-nya. Saya masih yakin bangsa yang besar adalah bangsa yang tau bagaimana memprioritaskan kesehatan dan kecerdasan generasi muda.
+
+Gitu dulu hari ini. Selamat tahun baru!
