@@ -5,10 +5,10 @@ summary: "Yuen Yuen Ang bilang korupsi itu ada empat jenis, dan efeknya ke ekono
 authors: [admin]
 tags: [buku, korupsi, Tiongkok, pembangunan, institusi]
 categories: [Ekonomi]
-date: 2027-01-02T09:00:00+07:00
-lastmod: 2027-01-02T09:00:00+07:00
+date: 2027-01-01T09:00:00+07:00
+lastmod: 2027-01-01T09:00:00+07:00
 featured: false
-draft: true
+draft: false
 
 image:
   caption: ""
@@ -49,15 +49,9 @@ Efeknya ke ekonomi juga beda-beda, dan Ang pakai analogi obat-obatan. Dua jenis 
 
 Nah, _access money_ itu steroid. Ototnya beneran jadi. Pengusaha yang bayar dapat tanah, izin, kontrak, atau kredit murah, jadi dia semangat investasi. Pejabatnya juga semangat karena ikut kebagian. Ekonominya tumbuh. Tapi seperti steroid, efek sampingnya numpuk di belakang.
 
-### _Unbundled Corruption Index_
+Supaya empat jenis tadi bisa diukur, Ang bikin [_Unbundled Corruption Index_](https://www.u4.no/blog/the-unbundled-corruption-index) (UCI). "Unbundled" artinya dipreteli: korupsi ga lagi dibundel jadi satu angka. Dia kaya survei persepsi gitu ke para ahli di 15 negara, termasuk Indonesia. Respondennya ga ditanya hal abstrak semacam "seberapa korup negara ini?", tapi dikasih cerita pendek, misalnya pengusaha yang dekat sama pejabat kuat, membiayai keluarganya, lalu dapat monopoli proyek konstruksi publik. Pertanyaannya: skenario kayak gini seberapa umum di negara tersebut? Mereka juga ga diminta menilai itu korupsi atau bukan, jadi hal yang legal pun tetap bisa kehitung korupsi.
 
-Supaya empat jenis tadi bisa diukur, Ang bikin [_Unbundled Corruption Index_](https://www.u4.no/blog/the-unbundled-corruption-index) (UCI). "Unbundled" artinya dipreteli: korupsi ga lagi dibundel jadi satu angka.
-
-Bentuknya survei persepsi ke para ahli di 15 negara, termasuk Indonesia. Respondennya ga ditanya hal abstrak semacam "seberapa korup negara ini?", tapi dikasih cerita pendek, misalnya pengusaha yang dekat sama pejabat kuat, membiayai keluarganya, lalu dapat monopoli proyek konstruksi publik. Pertanyaannya: skenario kayak gini seberapa umum di negara tersebut? Mereka juga ga diminta menilai itu korupsi atau bukan, jadi hal yang legal pun tetap bisa kehitung.
-
-Tiap jenis korupsi diberi skor sampai 10 (makin tinggi makin parah), lalu dijumlah jadi skor total maksimal 40. Yang dilihat bukan cuma totalnya, tapi juga komposisinya: jenis mana yang dominan. Di Tiongkok yang dominan _access money_, sementara di India _speed money_. Dibanding Rusia, Tiongkok sama-sama penuh kronisme, tapi tiga jenis korupsi lainnya, yang langsung mencekik pertumbuhan, lebih rendah.
-
-Tapi ini tetap ukuran persepsi, dan Ang sendiri menyebutnya masih prototipe.
+Tiap jenis korupsi diberi skor sampai 10 (makin tinggi makin parah), lalu dijumlah jadi skor total maksimal 40. Di situ dikasi liat bahwa total korupsi mirip dengan CPI: negara yg relatif korup kata CPI juga korup kata UCI dan sebaliknya. Tapi yg penting di situ komposisinya: jenis mana yang dominan. Di Tiongkok yang dominan _access money_, sementara di India _speed money_. Dibanding Rusia, Tiongkok sama-sama penuh kronisme, tapi tiga jenis korupsi lainnya, yang langsung mencekik pertumbuhan, lebih rendah. coba deh diliat [figure 2 di webnya](https://www.u4.no/blog/the-unbundled-corruption-index). Seru.
 
 ## Dampaknya ke pertumbuhan Tiongkok
 
@@ -85,11 +79,13 @@ Ini juga alasan kenapa indeks seperti _Corruption Perceptions Index_ (CPI) bisa 
 
 ## Buat Indonesia?
 
-Ang ga nulis buku ini buat kita, tapi susah bacanya tanpa kepikiran rumah sendiri.
+Ang ga nulis buku ini spesifik buat kita, tapi susah bacanya tanpa kepikiran rumah sendiri.
 
 Obrolan korupsi kita biasanya soal jumlah: kerugian negara berapa triliun, skor CPI naik apa turun. Itu penting, tapi cenderung menangkap jenis pencurian. _Access money_ sering ga meninggalkan kerugian negara yang gampang dihitung. Izinnya keluar, pabriknya (termasuk dapur dan koperasi) berdiri, PDB-nya naik. Tapi returnnya gimana?
 
 Ini nyambung ke [kebijakan industri]({{< relref "/post/Kembalinya-Kebijakan-Industri" >}}). Makin banyak izin, kuota, dan fasilitas yang dibagikan pemerintah, makin mahal harga sebuah akses. Jadi pertanyaannya bukan cuma industri mana yang mau didukung, tapi juga siapa yang milih, pakai kriteria apa, Returnnya apa (dan berapa), dan kapan dukungannya dicabut.
+
+Di bukunya sendiri, struktur korupsi Indonesia sebenernya sama dengan Tiongkok. Tapi kok kayaknya kita belum terlihat mengejar China yah? Mungkin ada faktor lain? Yang jelas, harus  hati-hati bacanya ya. Ga berarti bahwa majunya Tiongkok itu BERKAT si struktur korupsinya. Ga korupsi tetap lebih baik. Hanya saja ini mau debunk bahwa korupsi ga serta merta menahan growth di atas kertas.
 
 Bukunya sendiri enak dibaca, meskipun akademik. Kalau sempat baca satu bab aja, baca bagian yang membedah empat jenis korupsi itu. Habis itu, tiap baca berita korupsi, pasti otomatis nanya: ini yang jenis mana ya?
 
